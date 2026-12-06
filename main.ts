@@ -1,3 +1,8 @@
+// Sealed gate: /output/entry.txt must hold UTF-8 text of 1 to 600 characters,
+// and must contain more than whitespace alone.
+// Determinism: the entry is one fixed string constant.
+// The program takes no input and uses no network, clock, or randomness,
+// so every run writes identical bytes.
 // A short ETH forecast for tomorrow: one price call, one thesis,
 // and one checkable invalidation level, written to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
